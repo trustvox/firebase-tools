@@ -150,7 +150,7 @@
     "universal-analytics": "^0.5.3",
     "unzipper": "^0.10.10",
     "update-notifier": "^5.1.0",
-    "uuid": "^8.3.2",
+    "uuid": "^14.0.0",
     "winston": "^3.0.0",
     "winston-transport": "^4.4.0",
     "ws": "^7.2.3"
